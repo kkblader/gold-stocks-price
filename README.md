@@ -16,9 +16,6 @@ A machine learning and analytics platform analyzing historical gold stock data, 
 - `artifacts.joblib`: Trained model artifacts (~41MB).
 - `.streamlit/config.toml`: Streamlit custom configuration.
 
-## 🛠️ Setup & Installation
+## Link
 
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/YOUR_USERNAME/gold-stocks-price.git](https://github.com/YOUR_USERNAME/gold-stocks-price.git)
-   cd gold-stocks-price
+gold-stocks-price-joezqoznd6dyyfoambwn8n.streamlit.app
